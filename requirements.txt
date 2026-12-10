@@ -1,0 +1,17 @@
+# PitchPulse: Python dependencies
+# Developed with Python 3.14 and pandas 3.0 in VS Code
+
+# Data handling
+pandas>=3.0
+numpy
+
+# Plotting for the EDA notebook
+matplotlib
+seaborn
+
+# Running the notebooks (VS Code / Jupyter)
+ipykernel
+jupyter
+
+# Imported in the environment check cell of notebook 01
+scikit-learn
